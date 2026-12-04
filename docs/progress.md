@@ -1,8 +1,8 @@
-# Progress Tracker
+Progress tracker
 
 | Phase | Topic                         | Status      | Notes |
 |-------|-------------------------------|-------------|-------|
-| 1     | Foundations                   | In progress |       |
+  1     Done; Notes: "gitignore inline-comment bug found and fixed; ruleset target fixed"
 | 2     | Terraform fundamentals        | Not started |       |
 | 3     | Remote state + native locking | Not started |       |
 | 4     | Networking                    | Not started |       |
