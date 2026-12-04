@@ -1,4 +1,40 @@
 # --- Terraform ---
+# Downloaded providers/modules: re-creatable, large
+**/.terraform/*
+# State: can contain secrets, never commit
+*.tfstate
+*.tfstate.*
+# Saved plans can contain sensitive values
+*.tfplan
+crash.log
+crash.*.log
+# Real variable values (may be sensitive)
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+# NOTE: .terraform.lock.hcl is deliberately NOT ignored. We commit it.
+# NOTE: terraform.tfvars.example does not match *.tfvars, so it is committed.
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# --- Secrets & local env ---
+.env
+*.pem
+*.key
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+.DS_Store# --- Terraform ---
 **/.terraform/*          # downloaded providers/modules: re-creatable, large
 *.tfstate                # STATE: can contain secrets, never commit
 *.tfstate.*              # state backups
