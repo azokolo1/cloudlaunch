@@ -2,7 +2,7 @@
 
 | Phase | Topic                         | Status      | Notes |
 |-------|-------------------------------|-------------|-------|
-| 1     | Foundations                   | In progress |       |
+| 1     | Foundations                   | Done        | gitignore inline-comment bug fixed; ruleset enforcement set to Active |
 | 2     | Terraform fundamentals        | Not started |       |
 | 3     | Remote state + native locking | Not started |       |
 | 4     | Networking                    | Not started |       |
